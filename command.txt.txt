@@ -1,0 +1,12 @@
+Command:
+pwd	It shows where are right now. Folder path.
+ls	List of files present in the folder.
+cd day1	Go in the folder.
+cd ..	Go back.
+mkdir	To make directory.
+touch	To make empty file.
+cp	Copy file from one.txt to other.txt.
+mv	Move form one directory to other with path/ Rename the file.
+cat	To read the content of the file.
+rm	To delete the file from system (No recovery of the file).
+clear	To clear the terminal.
