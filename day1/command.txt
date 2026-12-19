@@ -1,0 +1,126 @@
+"#" is used for knowing the command but not performed in the terminal.
+
+Basic Linux Command:
+pwd	    It shows where are right now. Folder path.
+ls	    List of files present in the folder.
+cd      Go in the folder.
+cd ..	Go back.
+clear	To clear the terminal.
+echo    To display a line of text 
+exit    To exit the terminal.
+history To check the history of command that we have used
+man     Manual page for any Command
+whoami  We can see who is loggin the session/user
+hostname Gives system hostname.
+
+File and Directory operation
+touch	To make empty file.
+mkdir	To make directory.
+rm	    To delete the file from system (No recovery of the file).
+rmdir   To remove directory/empty directory.
+cp	    Copy file from one.txt to other.txt.
+mv	    Move form one directory to other with path/ Rename the file.
+dirname Gives fullpath of the current directory.
+basename Gives fullpath of the file. 
+#file   Identifies the type of file (text,binary,image,etc)
+#stat   Display the detail information
+
+File permission
+chmod   Changes file or directory permission
+chown   Change the ownership of a file
+chgrp   Change the group ownership of a file.
+#umask  Set default permission of newly created file.
+#lsattr List file attributes on the linux file sysytem.
+#chattr Change file attributes on the linux file system.
+#getfacl Display access control (ACL)list of the file
+#setfacl Sets ACL permissions on the file/directory.
+
+User & Group Maagement
+adduser     Add new user to the system.
+passwd      change the password 
+userdel     To delete user 
+groupadd    Create a group
+groupdel    To delete group
+id          Display user ID and group id.
+who         Shows who is logged in.
+sudo        Execute a commond with force/elevated privileges.
+su          Switchs to another user account.
+#groupmod   Modifies an existing group.
+#w           Shows logged-in user and what they are doing.
+#group       Displays group a user belongs to.
+#useradd    Lowlevel utility to add user.
+#usermod    Modifies a user account.
+
+Process Management 
+ps      Shows running Command
+top     Display real-time system process and usage.
+kill    Terminate the running task.
+bg      Resumes a job in the background.   
+fg      Bring a background job to the foreground.
+#htop    Interactive enhanced processor view 
+#killall Sends signal to processes by name.
+#nice    Start process with given priority.
+#renice  Changes priority of running process.
+#jobs    lists active jobs in the shell.
+#pidof   Finds the process ID of a running process.
+#watch   Repetes a command periodically and shows output.
+
+Archiving & Compression
+tar     Archives files into .tar format
+zip     Compresses files into .zip archive
+unzip   Decompress files/extract archive
+#gzip    Compresses files using .gz format
+#gunzip  Decompress .gz files/ unzip the files.
+
+Networking Command
+ip          Configures and display IP networking.
+ifconfig    Displays or Configures network interfaces.
+ip a        Display all networking address.
+ping        Checks connectivity to another host.
+ssh         Connects to remote machines securely.
+#traceroute Traces the route packets takes to a host.
+#netstart   Display networking connection 
+#ss         Display detailed socket statistics (modern replacement for netstat)
+#curl        Transfers data from to a server using supported protocol.
+
+Package Management
+apt         Modern package management tool for Debian-based system.
+apt-get     legacy tool for package operation.
+update      Update the default system application
+#apt-cache   Queries package information.
+
+System Information
+uname           Displays system information like kernel version.
+hostnamectl     Control system hostname and related setting.
+uptime          Shows how long the system has been running.
+lsusb           list usb devices.
+#free            Shows free space.
+#vmstat          report memory cpu, and i/o stats.
+#lscpu           display cpu architecture info.
+#lsblk           list block storage devices.
+#lspci           list PCI devices.
+#env             shows all enviroment variables.
+
+Text Processing
+cat	    To read the content of the file.
+tac     Display contents of a file in the reverse order.
+nl      Numbers the lines of the file.
+more    view files one page at a time.
+less    Advanced page to view files forword and backward.
+head    Display the beginning lines of a files .
+tail    Displays the ending lines of a files.
+cut     Removes section from each line of input.
+split   Splits a file into pieces.
+paste   Merges lines of files horiazontal.
+sort    Sorts lines of the files.
+uniq    Removes duplication lines from sorted data.
+wc      Countes lines, words, charaters.
+grep    Searches text using patterns.
+#tr      Translates or deletes characters
+
+Shell Scripting & variables
+alias       Creates shortcuts for commands.
+unalise     removes defines variables.
+read        Reads input from user into a variables.
+set         sets shell options and position parameters.
+unset       Removes a variables with attributes.
