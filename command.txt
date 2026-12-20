@@ -2,7 +2,7 @@
 
 Basic Linux Command:
 pwd	    It shows where are right now. Folder path.
-ls	    List of files present in the folder.
+ls -l -a     List of files present in the folder.
 cd      Go in the folder.
 cd ..	Go back.
 clear	To clear the terminal.
@@ -12,18 +12,22 @@ history To check the history of command that we have used
 man     Manual page for any Command
 whoami  We can see who is loggin the session/user
 hostname Gives system hostname.
+date    shows the date and time of system.
+open    to open the files, or any other link. 
+start   to start any program or application.
 
 File and Directory operation
-touch	To make empty file.
-mkdir	To make directory.
-rm	    To delete the file from system (No recovery of the file).
-rmdir   To remove directory/empty directory.
-cp	    Copy file from one.txt to other.txt.
-mv	    Move form one directory to other with path/ Rename the file.
-dirname Gives fullpath of the current directory.
+touch	 To make empty file.
+mkdir	 To make directory.
+rm -f -r    To delete the file from system (No recovery of the file).
+rmdir    To remove directory/empty directory.
+cp	     Copy file from one.txt to other.txt.
+mv	     Move form one directory to other with path/ Rename the file.
+nano     To open a text editor.
+dirname  Gives fullpath of the current directory.
 basename Gives fullpath of the file. 
-#file   Identifies the type of file (text,binary,image,etc)
-#stat   Display the detail information
+#file    Identifies the type of file (text,binary,image,etc)
+#stat    Display the detail information
 
 File permission
 chmod   Changes file or directory permission
@@ -106,8 +110,8 @@ cat	    To read the content of the file.
 tac     Display contents of a file in the reverse order.
 nl      Numbers the lines of the file.
 more    view files one page at a time.
-less    Advanced page to view files forword and backward.
-head    Display the beginning lines of a files .
+less -n 5   Advanced page to view files forword and backward.
+head -n 5   Display the beginning lines of a files .
 tail    Displays the ending lines of a files.
 cut     Removes section from each line of input.
 split   Splits a file into pieces.
